@@ -1,0 +1,1012 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2011 Peak Sales, Busiest Hour, Top German Products, Cancellation Share &amp; Frequent Buyers — Report</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root {
+  --ink: #0f172a;
+  --ink-soft: #334155;
+  --muted: #64748b;
+  --surface: rgba(255, 255, 255, 0.95);
+  --primary: #1e1b4b;
+  --shadow-sm: 0 4px 12px rgba(30, 27, 75, 0.05), 0 1px 3px rgba(15, 23, 42, 0.04);
+  --shadow-lg: 0 20px 40px -12px rgba(49, 46, 129, 0.16), 0 8px 20px -8px rgba(14, 116, 144, 0.12);
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: #eef2ff;
+  background-image:
+    radial-gradient(at 0% 0%, rgba(129, 140, 248, 0.28) 0px, transparent 50%),
+    radial-gradient(at 100% 0%, rgba(56, 189, 248, 0.28) 0px, transparent 50%),
+    radial-gradient(at 100% 55%, rgba(244, 114, 182, 0.18) 0px, transparent 50%),
+    radial-gradient(at 0% 75%, rgba(45, 212, 191, 0.22) 0px, transparent 50%),
+    linear-gradient(160deg, #e0e7ff 0%, #e0f2fe 35%, #f0fdfa 70%, #fae8ff 100%);
+  background-attachment: fixed;
+  color: var(--ink);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 15px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+
+main {
+  max-width: 1050px;
+  margin: 38px auto;
+  padding: 0 24px 56px;
+}
+
+/* Vibrant Hero Banner */
+header {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(125deg, #1e1b4b 0%, #3730a3 38%, #0284c7 75%, #0d9488 100%);
+  color: #ffffff;
+  padding: 46px 48px;
+  border-radius: 24px;
+  box-shadow: var(--shadow-lg);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+header::before {
+  content: "";
+  position: absolute;
+  top: -90px;
+  right: -50px;
+  width: 340px;
+  height: 340px;
+  background: radial-gradient(circle, rgba(244, 114, 182, 0.35) 0%, rgba(244, 114, 182, 0) 70%);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+header::after {
+  content: "";
+  position: absolute;
+  bottom: -110px;
+  left: 28%;
+  width: 320px;
+  height: 320px;
+  background: radial-gradient(circle, rgba(45, 212, 191, 0.32) 0%, rgba(45, 212, 191, 0) 70%);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.badge-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 16px;
+  position: relative;
+  z-index: 1;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(255, 255, 255, 0.18);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.32);
+  color: #ffffff;
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 5px 14px;
+  border-radius: 999px;
+}
+
+.badge.highlight {
+  background: linear-gradient(90deg, #f59e0b, #ec4899);
+  border: none;
+  box-shadow: 0 4px 12px rgba(236, 72, 153, 0.35);
+}
+
+h1 {
+  position: relative;
+  z-index: 1;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 34px;
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  margin: 0 0 12px;
+  text-shadow: 0 2px 10px rgba(15, 23, 42, 0.18);
+}
+
+header p.lead {
+  position: relative;
+  z-index: 1;
+  color: #e0f2fe;
+  font-size: 16px;
+  max-width: 740px;
+  margin: 0 0 24px;
+}
+
+.meta-strip {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 22px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.22);
+  font-size: 13px;
+  color: #bae6fd;
+}
+
+.meta-strip span strong {
+  color: #ffffff;
+  font-weight: 600;
+}
+
+/* KPI Grid */
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin: 26px 0 30px;
+}
+
+.kpi-card {
+  border-radius: 18px;
+  padding: 22px 22px;
+  box-shadow: var(--shadow-sm);
+  position: relative;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(10px);
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+.kpi-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-lg);
+}
+
+.kpi-card.c-blue {
+  background: linear-gradient(145deg, #ffffff 0%, #e0f2fe 100%);
+  border-top: 4px solid #0284c7;
+}
+.kpi-card.c-indigo {
+  background: linear-gradient(145deg, #ffffff 0%, #ede9fe 100%);
+  border-top: 4px solid #6366f1;
+}
+.kpi-card.c-rose {
+  background: linear-gradient(145deg, #ffffff 0%, #ffe4e6 100%);
+  border-top: 4px solid #f43f5e;
+}
+.kpi-card.c-teal {
+  background: linear-gradient(145deg, #ffffff 0%, #ccfbf1 100%);
+  border-top: 4px solid #14b8a6;
+}
+
+.kpi-label {
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--ink-soft);
+  margin-bottom: 6px;
+}
+
+.kpi-value {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 29px;
+  font-weight: 800;
+  line-height: 1.15;
+  margin-bottom: 5px;
+}
+
+.kpi-card.c-blue .kpi-value { color: #0369a1; }
+.kpi-card.c-indigo .kpi-value { color: #4338ca; }
+.kpi-card.c-rose .kpi-value { color: #be123c; }
+.kpi-card.c-teal .kpi-value { color: #0f766e; }
+
+.kpi-sub {
+  font-size: 12.5px;
+  color: var(--ink-soft);
+  font-weight: 500;
+}
+
+/* Sections */
+section {
+  background: var(--surface);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  border-radius: 20px;
+  padding: 30px 32px;
+  margin-bottom: 24px;
+  box-shadow: var(--shadow-sm);
+}
+
+.q-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 18px;
+  padding-bottom: 16px;
+  border-bottom: 2px solid #f1f5f9;
+}
+
+.q-title-group {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.q-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 11px;
+  color: #ffffff;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-weight: 800;
+  font-size: 16px;
+  flex-shrink: 0;
+  margin-top: 2px;
+  box-shadow: 0 4px 12px rgba(79, 70, 229, 0.28);
+}
+
+.qn-0 { background: linear-gradient(135deg, #334155, #0f172a); }
+.qn-1 { background: linear-gradient(135deg, #7c3aed, #ec4899); }
+.qn-2 { background: linear-gradient(135deg, #f59e0b, #ea580c); }
+.qn-3 { background: linear-gradient(135deg, #10b981, #059669); }
+.qn-4 { background: linear-gradient(135deg, #f43f5e, #be123c); }
+.qn-5 { background: linear-gradient(135deg, #3b82f6, #6366f1); }
+.qn-6 { background: linear-gradient(135deg, #0284c7, #0d9488); }
+
+h2 {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 20px;
+  font-weight: 800;
+  color: var(--primary);
+  margin: 0 0 4px;
+  letter-spacing: -0.01em;
+}
+
+.q-rule {
+  font-size: 13.5px;
+  color: var(--muted);
+  font-weight: 500;
+  margin: 0;
+}
+
+.answer-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 700;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.ap-purple { background: #f3e8ff; color: #6b21a8; border: 1px solid #d8b4fe; }
+.ap-amber  { background: #fef3c7; color: #92400e; border: 1px solid #fcd34d; }
+.ap-green  { background: #dcfce7; color: #166534; border: 1px solid #86efac; }
+.ap-rose   { background: #ffe4e6; color: #9f1239; border: 1px solid #fda4af; }
+.ap-blue   { background: #e0e7ff; color: #3730a3; border: 1px solid #a5b4fc; }
+
+p {
+  margin: 0 0 14px;
+  color: var(--ink-soft);
+}
+
+code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 13px;
+  background: #eef2ff;
+  color: #3730a3;
+  padding: 2px 7px;
+  border-radius: 6px;
+  border: 1px solid #c7d2fe;
+}
+
+/* Callout Boxes */
+.callout {
+  display: flex;
+  gap: 14px;
+  padding: 15px 18px;
+  border-radius: 14px;
+  margin-top: 16px;
+  font-size: 14px;
+  line-height: 1.55;
+}
+
+.callout.amber {
+  background: linear-gradient(135deg, #fffbeb 0%, #fef3c7 100%);
+  border: 1px solid #fcd34d;
+  border-left: 5px solid #f59e0b;
+  color: #78350f;
+}
+
+.callout.teal {
+  background: linear-gradient(135deg, #f0fdfa 0%, #ccfbf1 100%);
+  border: 1px solid #5eead4;
+  border-left: 5px solid #0d9488;
+  color: #115e59;
+}
+
+.callout-icon {
+  font-size: 18px;
+  line-height: 1.3;
+  flex-shrink: 0;
+}
+
+/* Tables */
+.table-wrap {
+  overflow-x: auto;
+  margin: 14px 0 6px;
+  border: 1px solid #cbd5e1;
+  border-radius: 14px;
+  background: #ffffff;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+th {
+  background: linear-gradient(90deg, #eef2ff 0%, #e0f2fe 100%);
+  color: #1e1b4b;
+  font-weight: 700;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 13px 15px;
+  text-align: left;
+  border-bottom: 1px solid #cbd5e1;
+}
+
+td {
+  padding: 12px 15px;
+  border-bottom: 1px solid #f1f5f9;
+  color: var(--ink);
+}
+
+tbody tr:nth-child(even) td {
+  background: #f8fafc;
+}
+
+tbody tr:last-child td { border-bottom: none; }
+tbody tr:hover td { background: #eff6ff; }
+
+tr.highlight-row td {
+  background: linear-gradient(90deg, #fef3c7 0%, #fde68a 100%) !important;
+  color: #78350f;
+  font-weight: 700;
+}
+
+td.num, th.num {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Pills & Badges */
+.pill {
+  display: inline-block;
+  padding: 3px 11px;
+  border-radius: 999px;
+  font-size: 11.5px;
+  font-weight: 700;
+}
+
+.pill.green { background: #dcfce7; color: #15803d; border: 1px solid #86efac; }
+.pill.amber { background: #fef3c7; color: #b45309; border: 1px solid #fcd34d; }
+.pill.blue  { background: #e0e7ff; color: #3730a3; border: 1px solid #a5b4fc; }
+
+.rank-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 25px;
+  height: 25px;
+  border-radius: 7px;
+  background: #e2e8f0;
+  color: var(--ink-soft);
+  font-weight: 700;
+  font-size: 12px;
+}
+
+.rank-badge.top {
+  background: linear-gradient(135deg, #4f46e5, #0284c7);
+  color: #ffffff;
+  box-shadow: 0 2px 6px rgba(79, 70, 229, 0.3);
+}
+
+/* Bar Chart */
+.chart-box {
+  background: linear-gradient(145deg, #f8fafc 0%, #eef2ff 100%);
+  border: 1px solid #c7d2fe;
+  border-radius: 16px;
+  padding: 22px 24px;
+  margin-top: 16px;
+}
+
+.barrow {
+  display: grid;
+  grid-template-columns: 185px 1fr 115px;
+  gap: 14px;
+  align-items: center;
+  margin: 10px 0;
+  font-size: 13.5px;
+}
+
+.bar-label {
+  color: var(--ink-soft);
+  font-weight: 500;
+}
+
+.bar-label.peak {
+  color: #be123c;
+  font-weight: 800;
+}
+
+.track {
+  height: 13px;
+  background: rgba(203, 213, 225, 0.65);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.bar {
+  height: 100%;
+  background: linear-gradient(90deg, #38bdf8, #3b82f6);
+  border-radius: 999px;
+}
+
+.bar.q4 {
+  background: linear-gradient(90deg, #8b5cf6, #6366f1);
+}
+
+.bar.peak {
+  background: linear-gradient(90deg, #f59e0b, #ec4899, #8b5cf6);
+}
+
+.val {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+/* Cancellation Visual Bar */
+.cancel-summary {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  margin: 16px 0;
+}
+
+.cs-box {
+  padding: 16px 18px;
+  border-radius: 14px;
+  border: 1px solid #e2e8f0;
+  background: #f8fafc;
+}
+
+.cs-box.rose {
+  background: linear-gradient(135deg, #fff1f2 0%, #ffe4e6 100%);
+  border-color: #fecdd3;
+}
+
+.cs-box span {
+  display: block;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--muted);
+  margin-bottom: 4px;
+}
+
+.cs-box strong {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 24px;
+  font-weight: 800;
+  color: var(--primary);
+}
+
+.cs-box.rose strong {
+  color: #be123c;
+}
+
+.stacked-bar {
+  display: flex;
+  height: 16px;
+  border-radius: 999px;
+  overflow: hidden;
+  background: #e2e8f0;
+  margin-top: 12px;
+}
+
+.sb-active {
+  width: 85.19%;
+  background: linear-gradient(90deg, #10b981, #0284c7);
+}
+
+.sb-cancel {
+  width: 14.81%;
+  background: linear-gradient(90deg, #f43f5e, #e11d48);
+}
+
+.sb-legend {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--ink-soft);
+  margin-top: 8px;
+}
+
+/* Recommendations Cards */
+.rec-list {
+  display: grid;
+  gap: 13px;
+  margin-top: 12px;
+}
+
+.rec-item {
+  display: flex;
+  gap: 15px;
+  align-items: flex-start;
+  background: linear-gradient(135deg, #ffffff 0%, #f5f3ff 100%);
+  border: 1px solid #ddd6fe;
+  border-radius: 14px;
+  padding: 16px 20px;
+}
+
+.rec-item:nth-child(even) {
+  background: linear-gradient(135deg, #ffffff 0%, #f0f9ff 100%);
+  border-color: #bae6fd;
+}
+
+.rec-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #4f46e5, #ec4899);
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 800;
+  flex-shrink: 0;
+  margin-top: 2px;
+  box-shadow: 0 3px 8px rgba(79, 70, 229, 0.25);
+}
+
+.rec-body strong {
+  display: block;
+  color: var(--primary);
+  font-size: 14.8px;
+  margin-bottom: 3px;
+}
+
+.rec-body span {
+  color: var(--ink-soft);
+  font-size: 13.8px;
+}
+
+.small-note {
+  color: var(--muted);
+  font-size: 12.8px;
+  margin-top: 10px;
+}
+
+footer {
+  margin-top: 30px;
+  padding: 22px 26px;
+  background: linear-gradient(135deg, #1e1b4b 0%, #312e81 100%);
+  border-radius: 16px;
+  color: #e0e7ff;
+  font-size: 13px;
+  box-shadow: var(--shadow-sm);
+}
+
+footer p {
+  margin: 0 0 6px;
+  color: #e0e7ff;
+}
+
+footer code {
+  background: rgba(255, 255, 255, 0.15);
+  color: #ffffff;
+  border-color: rgba(255, 255, 255, 0.25);
+}
+
+footer p:last-child { margin-bottom: 0; }
+
+@media (max-width: 780px) {
+  .kpi-grid, .cancel-summary { grid-template-columns: repeat(2, 1fr); }
+  .q-header { flex-direction: column; }
+  header { padding: 30px 24px; }
+  h1 { font-size: 26px; }
+  section { padding: 22px 20px; }
+  .barrow { grid-template-columns: 1fr 100px; }
+  .barrow .track { grid-column: 1 / 3; grid-row: 2; }
+  .barrow .val { grid-column: 2; grid-row: 1; }
+}
+
+@media print {
+  body { background: #eef2ff; }
+  main { margin: 0; padding: 0; max-width: 100%; }
+  header, .kpi-card, section, footer { box-shadow: none; break-inside: avoid; }
+  body, header, .kpi-card, .bar, .pill, .badge, .rec-num, .q-num, .answer-pill, .sb-active, .sb-cancel, footer {
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+}
+</style>
+</head>
+<body>
+<main>
+
+  <header>
+    <div class="badge-row">
+      <span class="badge">Section 1 · Full File Analysis</span>
+      <span class="badge highlight">Preliminary Report</span>
+    </div>
+    <h1>2011 Peak Sales, Busiest Hour, Top German Products, Cancellation Share &amp; Frequent Buyers</h1>
+    <p class="lead">Preliminary full-file findings on 2011 monthly net sales, peak order hours, German customer products, invoice cancellations, and top repeat buyers.</p>
+    <div class="meta-strip">
+      <span>Dataset: <strong>carrie1/ecommerce-data (data.csv)</strong></span>
+      <span>Records: <strong>541,909 rows · 25,900 invoices</strong></span>
+      <span>Prepared: <strong>10 December 2026</strong></span>
+    </div>
+  </header>
+
+  <div class="kpi-grid">
+    <div class="kpi-card c-purple" style="background: linear-gradient(145deg, #ffffff 0%, #f3e8ff 100%); border-top: 4px solid #7c3aed;">
+      <div class="kpi-label">Q1 · Peak Month (2011)</div>
+      <div class="kpi-value" style="color: #6b21a8;">Nov 2011</div>
+      <div class="kpi-sub">£1,461,756.25 net sales</div>
+    </div>
+    <div class="kpi-card c-blue">
+      <div class="kpi-label">Q2 · Busiest Hour</div>
+      <div class="kpi-value">12:00 PM</div>
+      <div class="kpi-sub">3,962 unique orders</div>
+    </div>
+    <div class="kpi-card c-rose">
+      <div class="kpi-label">Q4 · Cancelled Share</div>
+      <div class="kpi-value">14.81%</div>
+      <div class="kpi-sub">3,836 of 25,900 invoices</div>
+    </div>
+    <div class="kpi-card c-teal">
+      <div class="kpi-label">Q5 · Most Frequent Buyer</div>
+      <div class="kpi-value">ID 14911</div>
+      <div class="kpi-sub">248 separate invoices</div>
+    </div>
+  </div>
+
+  <!-- Overview -->
+  <section>
+    <div class="q-header">
+      <div class="q-title-group">
+        <span class="q-num qn-0">&#9776;</span>
+        <div>
+          <h2>Dataset Overview &amp; Methodology</h2>
+          <p class="q-rule">Baseline file dimensions and calculation rules applied across all five questions</p>
+        </div>
+      </div>
+    </div>
+    <p>The full transaction file (<code>/kaggle/input/datasets/carrie1/ecommerce-data/data.csv</code>) contains <strong>541,909 rows</strong> and <strong>8 raw columns</strong> (<code>InvoiceNo</code>, <code>StockCode</code>, <code>Description</code>, <code>Quantity</code>, <code>InvoiceDate</code>, <code>UnitPrice</code>, <code>CustomerID</code>, <code>Country</code>), enriched with a derived <code>Revenue = Quantity × UnitPrice</code> column.</p>
+    <div class="callout amber">
+      <span class="callout-icon">&#9888;</span>
+      <div><strong>Preliminary status:</strong> All answers below are transcribed directly from the executed Kaggle notebook outputs. They reflect descriptive full-file metrics rather than net profitability or causal drivers.</div>
+    </div>
+  </section>
+
+  <!-- Question 1 -->
+  <section>
+    <div class="q-header">
+      <div class="q-title-group">
+        <span class="q-num qn-1">1</span>
+        <div>
+          <h2>Which month of 2011 had the highest net sales?</h2>
+          <p class="q-rule">Rule: Net means cancellations count against the total (Quantity &times; UnitPrice across all rows)</p>
+        </div>
+      </div>
+      <span class="answer-pill ap-purple">Answer: November 2011 (£1,461,756.25)</span>
+    </div>
+    <p>Filtering the dataset to calendar year 2011 and summing net <code>Revenue</code> by month (including negative cancellation rows) shows that <strong>November 2011 (Month 11) achieved the highest net sales at £1,461,756.25</strong>. Net sales ramp up sharply starting in September (£1.02m) and October (£1.07m) before peaking in November—nearly triple the February (£498.1k) and April (£493.2k) lows.</p>
+    <div class="chart-box">
+      <div class="barrow"><div class="bar-label">January 2011 (1)</div><div class="track"><div class="bar" style="width:38.3%"></div></div><div class="val">£560,000.26</div></div>
+      <div class="barrow"><div class="bar-label">February 2011 (2)</div><div class="track"><div class="bar" style="width:34.1%"></div></div><div class="val">£498,062.65</div></div>
+      <div class="barrow"><div class="bar-label">March 2011 (3)</div><div class="track"><div class="bar" style="width:46.7%"></div></div><div class="val">£683,267.08</div></div>
+      <div class="barrow"><div class="bar-label">April 2011 (4)</div><div class="track"><div class="bar" style="width:33.7%"></div></div><div class="val">£493,207.12</div></div>
+      <div class="barrow"><div class="bar-label">May 2011 (5)</div><div class="track"><div class="bar" style="width:49.5%"></div></div><div class="val">£723,333.51</div></div>
+      <div class="barrow"><div class="bar-label">June 2011 (6)</div><div class="track"><div class="bar" style="width:47.3%"></div></div><div class="val">£691,123.12</div></div>
+      <div class="barrow"><div class="bar-label">July 2011 (7)</div><div class="track"><div class="bar" style="width:46.6%"></div></div><div class="val">£681,300.11</div></div>
+      <div class="barrow"><div class="bar-label">August 2011 (8)</div><div class="track"><div class="bar" style="width:46.7%"></div></div><div class="val">£682,680.51</div></div>
+      <div class="barrow"><div class="bar-label">September 2011 (9)</div><div class="track"><div class="bar q4" style="width:69.8%"></div></div><div class="val">£1,019,687.62</div></div>
+      <div class="barrow"><div class="bar-label">October 2011 (10)</div><div class="track"><div class="bar q4" style="width:73.2%"></div></div><div class="val">£1,070,704.67</div></div>
+      <div class="barrow"><div class="bar-label peak">November 2011 (11 · Peak)</div><div class="track"><div class="bar peak" style="width:100%"></div></div><div class="val" style="color:#be123c;font-weight:800;">£1,461,756.25</div></div>
+      <div class="barrow"><div class="bar-label">December 2011 (12 · Partial)</div><div class="track"><div class="bar" style="width:29.7%"></div></div><div class="val">£433,668.01</div></div>
+    </div>
+  </section>
+
+  <!-- Question 2 -->
+  <section>
+    <div class="q-header">
+      <div class="q-title-group">
+        <span class="q-num qn-2">2</span>
+        <div>
+          <h2>What hour of the day gets the most orders?</h2>
+          <p class="q-rule">Rule: The hour sits inside InvoiceDate (counted by unique InvoiceNo per hour)</p>
+        </div>
+      </div>
+      <span class="answer-pill ap-amber">Answer: 12:00 PM (3,962 orders)</span>
+    </div>
+    <p>Extracting the hour component from <code>InvoiceDate</code> and counting unique invoices shows that <strong>12:00 PM (Hour 12) is the busiest hour of the day with 3,962 unique orders</strong>. Order activity is concentrated during daytime business hours (09:00–16:00), with zero orders recorded between 21:00 and 05:00.</p>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Time Window</th>
+            <th class="num">Unique Orders</th>
+            <th>Hourly Breakdown</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>06:00 – 08:00</td>
+            <td class="num">677</td>
+            <td>06:00 (22) &middot; 07:00 (31) &middot; 08:00 (624)</td>
+          </tr>
+          <tr>
+            <td>09:00 – 11:00</td>
+            <td class="num">7,950</td>
+            <td>09:00 (1,824) &middot; 10:00 (2,961) &middot; 11:00 (3,165)</td>
+          </tr>
+          <tr class="highlight-row">
+            <td>12:00 (Hour 12 · Busiest)</td>
+            <td class="num">3,962</td>
+            <td>Peak single hour across the entire dataset</td>
+          </tr>
+          <tr>
+            <td>13:00 – 15:00</td>
+            <td class="num">9,575</td>
+            <td>13:00 (3,369) &middot; 14:00 (3,137) &middot; 15:00 (3,069)</td>
+          </tr>
+          <tr>
+            <td>16:00 – 17:00</td>
+            <td class="num">3,157</td>
+            <td>16:00 (1,952) &middot; 17:00 (1,205)</td>
+          </tr>
+          <tr>
+            <td>18:00 – 20:00</td>
+            <td class="num">580</td>
+            <td>18:00 (333) &middot; 19:00 (219) &middot; 20:00 (28)</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- Question 3 -->
+  <section>
+    <div class="q-header">
+      <div class="q-title-group">
+        <span class="q-num qn-3">3</span>
+        <div>
+          <h2>What are the top 5 products German customers buy?</h2>
+          <p class="q-rule">Rule: Country is spelled Germany in the file (ranked by total unit Quantity)</p>
+        </div>
+      </div>
+      <span class="answer-pill ap-green">Top SKU: Round Snack Boxes (1,218)</span>
+    </div>
+    <p>Filtering transactions where <code>Country == 'Germany'</code> and summing <code>Quantity</code> by product description yields the top 5 items below. Notably, <code>POSTAGE</code> appears at rank #3 (1,104 units) in raw quantity rankings alongside four physical retail SKUs.</p>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th style="width: 70px;">Rank</th>
+            <th>Product Description</th>
+            <th class="num">Total Quantity</th>
+            <th>Category Note</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><span class="rank-badge top">1</span></td>
+            <td><strong>ROUND SNACK BOXES SET OF4 WOODLAND</strong></td>
+            <td class="num"><strong>1,218</strong></td>
+            <td><span class="pill green">Physical SKU (#1)</span></td>
+          </tr>
+          <tr>
+            <td><span class="rank-badge top">2</span></td>
+            <td><strong>ASSORTED COLOURS SILK FAN</strong></td>
+            <td class="num"><strong>1,164</strong></td>
+            <td><span class="pill green">Physical SKU (#2)</span></td>
+          </tr>
+          <tr>
+            <td><span class="rank-badge">3</span></td>
+            <td><strong>POSTAGE</strong></td>
+            <td class="num"><strong>1,104</strong></td>
+            <td><span class="pill amber">Shipping Fee (Non-SKU)</span></td>
+          </tr>
+          <tr>
+            <td><span class="rank-badge">4</span></td>
+            <td><strong>WOODLAND CHARLOTTE BAG</strong></td>
+            <td class="num"><strong>1,019</strong></td>
+            <td><span class="pill green">Physical SKU (#3)</span></td>
+          </tr>
+          <tr>
+            <td><span class="rank-badge">5</span></td>
+            <td><strong>PACK OF 72 RETROSPOT CAKE CASES</strong></td>
+            <td class="num"><strong>1,002</strong></td>
+            <td><span class="pill green">Physical SKU (#4)</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- Question 4 -->
+  <section>
+    <div class="q-header">
+      <div class="q-title-group">
+        <span class="q-num qn-4">4</span>
+        <div>
+          <h2>What share of all invoices were cancelled?</h2>
+          <p class="q-rule">Rule: A cancelled invoice number starts with C (evaluated across all unique InvoiceNo)</p>
+        </div>
+      </div>
+      <span class="answer-pill ap-rose">Answer: 14.81% (3,836 / 25,900)</span>
+    </div>
+    <p>Across the entire dataset, there are <strong>25,900 unique invoice numbers</strong>, of which <strong>3,836 begin with the prefix <code>'C'</code></strong>. This represents an overall invoice cancellation share of <strong>14.81%</strong> (roughly 1 in every 6.75 invoices).</p>
+    <div class="cancel-summary">
+      <div class="cs-box">
+        <span>Total Unique Invoices</span>
+        <strong>25,900</strong>
+      </div>
+      <div class="cs-box rose">
+        <span>Cancelled Invoices ('C')</span>
+        <strong>3,836</strong>
+      </div>
+      <div class="cs-box rose">
+        <span>Cancelled Share</span>
+        <strong>14.81%</strong>
+      </div>
+    </div>
+    <div class="stacked-bar">
+      <div class="sb-active"></div>
+      <div class="sb-cancel"></div>
+    </div>
+    <div class="sb-legend">
+      <span>Standard Invoices: 22,064 (85.19%)</span>
+      <span style="color:#be123c;">Cancelled Invoices ('C'): 3,836 (14.81%)</span>
+    </div>
+  </section>
+
+  <!-- Question 5 -->
+  <section>
+    <div class="q-header">
+      <div class="q-title-group">
+        <span class="q-num qn-5">5</span>
+        <div>
+          <h2>Which 5 customers order most often, not most money?</h2>
+          <p class="q-rule">Rule: Count separate invoices, not rows (excluding rows with missing CustomerID)</p>
+        </div>
+      </div>
+      <span class="answer-pill ap-blue">Top Buyer: Customer 14911 (248 orders)</span>
+    </div>
+    <p>Dropping transactions with missing <code>CustomerID</code> and counting distinct <code>InvoiceNo</code> entries per customer identifies the five most frequent buyers below, led by <strong>Customer 14911 with 248 separate invoices</strong>.</p>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th style="width: 70px;">Rank</th>
+            <th>Customer ID</th>
+            <th class="num">Separate Invoices</th>
+            <th>Frequency Tier</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><span class="rank-badge top">1</span></td>
+            <td><strong>14911</strong></td>
+            <td class="num"><strong>248</strong></td>
+            <td><span class="pill blue">Rank #1 Most Frequent</span></td>
+          </tr>
+          <tr>
+            <td><span class="rank-badge top">2</span></td>
+            <td><strong>12748</strong></td>
+            <td class="num"><strong>224</strong></td>
+            <td><span class="pill blue">Rank #2 Most Frequent</span></td>
+          </tr>
+          <tr>
+            <td><span class="rank-badge">3</span></td>
+            <td><strong>17841</strong></td>
+            <td class="num"><strong>169</strong></td>
+            <td><span class="pill green">Top 5 Repeat Account</span></td>
+          </tr>
+          <tr>
+            <td><span class="rank-badge">4</span></td>
+            <td><strong>14606</strong></td>
+            <td class="num"><strong>128</strong></td>
+            <td><span class="pill green">Top 5 Repeat Account</span></td>
+          </tr>
+          <tr>
+            <td><span class="rank-badge">5</span></td>
+            <td><strong>15311</strong></td>
+            <td class="num"><strong>118</strong></td>
+            <td><span class="pill green">Top 5 Repeat Account</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="small-note">Note: Separate invoice counts per CustomerID include all distinct invoice numbers recorded for each customer prior to separating <code>'C'</code>-prefixed cancellation invoices.</p>
+  </section>
+
+  <!-- Recommendations -->
+  <section>
+    <div class="q-header">
+      <div class="q-title-group">
+        <span class="q-num qn-6">&#10003;</span>
+        <div>
+          <h2>Key Takeaways &amp; Preliminary Recommendations</h2>
+          <p class="q-rule">Actionable operational next steps derived from the five full-file findings</p>
+        </div>
+      </div>
+    </div>
+    <div class="rec-list">
+      <div class="rec-item">
+        <div class="rec-num">1</div>
+        <div class="rec-body">
+          <strong>Scale inventory and fulfilment before September (Q1 Finding)</strong>
+          <span>Net monthly sales jump +49% from August (£682.7k) to September (£1.02m) before peaking in November (£1.46m). Stocking and staffing should scale ahead of Q4.</span>
+        </div>
+      </div>
+      <div class="rec-item">
+        <div class="rec-num">2</div>
+        <div class="rec-body">
+          <strong>Protect peak midday operations around 12:00 PM (Q2 Finding)</strong>
+          <span>With orders peaking at 12:00 PM (3,962 orders) and staying heavy from 10:00 AM to 3:00 PM, schedule system maintenance overnight (21:00–05:00).</span>
+        </div>
+      </div>
+      <div class="rec-item">
+        <div class="rec-num">3</div>
+        <div class="rec-body">
+          <strong>Separate shipping fees from merchandise in regional rankings (Q3 Finding)</strong>
+          <span>Filter out <code>POSTAGE</code> (1,104 units in Germany) so commercial buying decisions rely strictly on physical product SKUs.</span>
+        </div>
+      </div>
+      <div class="rec-item">
+        <div class="rec-num">4</div>
+        <div class="rec-body">
+          <strong>Audit the 14.81% invoice cancellation rate (Q4 &amp; Q5 Findings)</strong>
+          <span>Investigate the 3,836 <code>'C'</code>-prefixed invoices and separate completed purchases from credit notes when evaluating top frequent buyers like Customer 14911 (248 invoices) and Customer 12748 (224 invoices).</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p><strong>Source &amp; Method:</strong> Transcribed directly from the user-supplied Kaggle Python notebook output (<code>carrie1/ecommerce-data/data.csv</code>). Net sales are computed as <code>Quantity × UnitPrice</code> across all rows. Currency figures reflect GBP (£).</p>
+    <p><strong>Report Status:</strong> Preliminary exploratory analysis addressing the five full-file questions.</p>
+  </footer>
+
+</main>
+</body>
+</html>
